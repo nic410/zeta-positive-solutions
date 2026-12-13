@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23197915.svg)](https://doi.org/10.5281/zenodo.23197915) [![Lean](https://github.com/nic410/zeta-positive-solutions/actions/workflows/lean.yml/badge.svg)](https://github.com/nic410/zeta-positive-solutions/actions/workflows/lean.yml)
 
+> **Archived, 13 December 2026.** Since this paper appeared, machine-checked proofs of the Riemann hypothesis have been announced: by Levent Alpöge, found with Claude (20 November 2026; a shorter Lean version, [lsernau/grh-lean](https://github.com/lsernau/grh-lean), followed on 25 November), and by OpenAI, for the extended Riemann hypothesis ([openai/math](https://github.com/openai/math), 12 December 2026). Neither has yet been checked by human experts. The results here stand as stated; their purpose as a step towards the Riemann hypothesis is superseded if those proofs stand. The repository is kept read-only as the record of the preprint; all released versions are at [doi:10.5281/zenodo.23197915](https://doi.org/10.5281/zenodo.23197915).
+
 **Status: preprint, October 2026; not yet peer-reviewed.** Author: Nic Johns. Licensing: the papers and documentation
 are CC BY 4.0, the scripts are Apache-2.0 (see [Licence](#licence)).
 
